@@ -1,0 +1,30 @@
+# Downloady
+
+> Downloady is a free Windows download manager with parallel connections, resume, browser video and audio downloads, Quiet mode, Dark Mode and Light Mode.
+
+The download page lists the official Windows packages. Release notes describe changes by version.
+
+## Pages
+
+- [Trang chủ](https://downloady.kio.run/vi/)
+- [Tải xuống](https://downloady.kio.run/vi/download/)
+- [Điều khoản](https://downloady.kio.run/vi/terms/)
+- [Quyền riêng tư](https://downloady.kio.run/vi/privacy/)
+- [Thỏa thuận cấp phép](https://downloady.kio.run/vi/eula/)
+- [Giấy phép](https://downloady.kio.run/vi/licenses/)
+- [Ghi chú phát hành 1.0.1](https://downloady.kio.run/vi/releases/1.0.1/)
+- [Home](https://downloady.kio.run/)
+- [Download](https://downloady.kio.run/download/)
+- [Terms of use](https://downloady.kio.run/terms/)
+- [Privacy policy](https://downloady.kio.run/privacy/)
+- [License agreement](https://downloady.kio.run/eula/)
+- [Licenses](https://downloady.kio.run/licenses/)
+- [Release notes 1.0.1](https://downloady.kio.run/releases/1.0.1/)
+- [Release notes 1.0.0](https://downloady.kio.run/releases/1.0.0/)
+- [Ghi chú phát hành 1.0.0](https://downloady.kio.run/vi/releases/1.0.0/)
+
+## Resources
+
+- [Site map](https://downloady.kio.run/sitemap.xml)
+- [Downloady page lookup](https://downloady.kio.run/skills/downloady-pages/SKILL.md)
+- [5KBS](https://www.5kbs.com/)
